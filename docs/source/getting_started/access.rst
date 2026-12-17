@@ -9,6 +9,12 @@ SLAC Confluence, including the
 on Atlassian Cloud. Logging in is a two-step process:
 
 1. Log in with your **Atlassian account**.
+
+If you see this icon in the top right corner of the page, please click it to trigger the Atlassian login:
+
+   .. image:: https://github.com/user-attachments/assets/219aceb9-ca32-488f-9f11-7c1747f3a419
+      :alt: Atlassian login icon
+
 2. You are then redirected to the SLAC single sign-on (SSO) page, where you log
    in with your `federated (institutional) identity <https://lsstdesc.org/slac-auth/getting_started/slac_fed_login.html>`__, your `SLAC Guest account <https://lsstdesc.org/slac-auth/getting_started/slac_guest.html#logging-into-slac-confluence-with-a-slac-guest-account>`__,
    or your `SLAC Computing (AD/Windows) account <https://lsstdesc.org/slac-auth/getting_started/slac_account.html#how-to-log-into-slac-confluence-using-your-slac-computing-ad-account>`__.  If unsure about which type of account you have, 
