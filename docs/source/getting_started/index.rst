@@ -1,5 +1,5 @@
 Getting Started with SLAC Authentication
-======================================
+========================================
 
 .. toctree::
    :maxdepth: 1
@@ -8,6 +8,7 @@ Getting Started with SLAC Authentication
    slac_account
    slac_invite
    slac_invite_sgg
+   atlassian_account
    slac_fed_login
    slac_guest
 

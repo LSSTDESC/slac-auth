@@ -1,5 +1,5 @@
 Welcome to LSSTDESC's SLAC-AUTH Documentation
-======================================
+=============================================
 
 .. toctree::
    :maxdepth: 1

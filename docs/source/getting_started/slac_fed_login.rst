@@ -1,11 +1,14 @@
-Logging into SLAC Confluence Using Your Federated Identity
-===========================================================
+Logging into SLAC Confluence (Atlassian Cloud) Using Your Federated Identity
+============================================================================
 
 .. note::
 
    If you are a SLAC Computing account holder, please see
-   `these instructions instead
-   <https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Computing-Accounts-(Unix-and-or-Windows-SSO)#how-to-log-into-slac-web-applications-using-your-slac-federated-identity>`_.
+   :doc:`slac_account` instead.
+
+   SLAC Confluence is now hosted on Atlassian Cloud. SLAC IT's documentation
+   for this change is available in
+   `KB0015519 <https://slacprod.servicenowservices.com/kb_view.do?sysparm_article=KB0015519>`__.
 
 Once you complete the invitation process, you should test logging into SLAC
 Confluence and PubDB using your federated identity credentials.
@@ -15,18 +18,23 @@ Confluence and PubDB using your federated identity credentials.
    PubDB is updated 6 times a day with new usernames so that DESC members can
    log in. Please wait a few hours before trying to log into PubDB.
 
-When you visit a SLAC web application such as the
-`DESC space in SLAC Confluence <https://confluence.slac.stanford.edu/display/LSSTDESC/Home>`_
-and click **Log in**, you will see a login screen:
+Logging in takes two steps: first your Atlassian account, then your federated
+identity.
 
-.. image:: https://github.com/user-attachments/assets/552b59eb-07fb-4527-906b-b694aa98ed9f
-   :width: 40%
-   :alt: SLAC Confluence login screen showing the Identity Provider search box
-
-Find your institution using the text box at the bottom where it says **Enter
-Identity Provider Here**, click your institution's name, and provide your
-credentials. You will use the same username and password you normally use at
-your institution.
+1. Visit an LSST DESC Confluence URL, such as the
+   `DESC space in SLAC Confluence <https://slac.atlassian.net/wiki/spaces/LSSTDESC>`__.
+2. Log in with your **Atlassian account**. If you don't have one yet, or it
+   hasn't been verified, see :doc:`atlassian_account`.
+3. You will be redirected to the SLAC single sign-on page. Find your
+   institution using the text box where it says **Enter Identity Provider
+   Name**, click your institution's name, and provide your credentials. You
+   will use the same username and password you normally use at your
+   institution.
 
 If all is well, you should be logged into SLAC Confluence and see your username
 displayed in the top right of the screen.
+
+.. tip::
+
+   If you are logged into the wrong Atlassian account, or the login keeps
+   looping, try again from a private/incognito browser window.

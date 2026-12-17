@@ -34,13 +34,21 @@ Handling the SLAC Invitation Email: Quick Overview
 
   * `Option 1 <option1_>`_: You are a **new** DESC member or you have **never** registered credentials with SLAC to access the DESC space on Confluence 
   * **Option 2**: You have already registered your federated account for SLAC access. Log in with the **same** federated credentials you registered previously.  This is important to make sure you are linked to your existing Confluence account. If using a SLAC AD account, please follow the `directions here to log in <http://lsstdesc.org/slac-auth/getting_started/slac_account.html>`__. If unsure about what type of credentials you used, please check this `spreadsheet <https://docs.google.com/spreadsheets/d/1ZWFefZjDcDNCez63lhpNaquLmJ9pYb71LW-Q6Jr_jgI/edit?usp=sharing>`__.
-  * **Option 3**: You have a SLAC Guest account `Log in using your SLAC Guest account credentials <https://github.com/LSSTDESC/slac-auth/blob/main/docs/source/getting_started/slac_guest.rst#id2>`_
+  * **Option 3**: You have a SLAC Guest account. On the page the link opens, search for **SLAC Guest** and log in with your SLAC Guest account credentials (see steps 3–6 of :ref:`Logging into SLAC Confluence with a SLAC Guest Account <slac-guest-login>`). You do not need to log in to Atlassian for this step.
 
 When you successfully complete this final step, you should see a "Thank you for registering your federated identity with the SLAC Guest Gateway!" message.
 
 Your registration data will be validated and verified against existing records. Once this process is complete (typically 1-2 hours, if no issues are found), you will receive a **Welcome to SLAC** email with your SLAC ID (SID#).
 
 After receiving the **Welcome to SLAC** email, it will take SLAC up to 2 business days to add your registered credentials to the DESC group on SLAC Confluence. DESC Operations will send you an email notification.
+
+.. note::
+
+   SLAC Confluence is now hosted on Atlassian Cloud at
+   `https://slac.atlassian.net/wiki/spaces/LSSTDESC <https://slac.atlassian.net/wiki/spaces/LSSTDESC>`__.
+   To log in you will need a verified Atlassian account that uses the **same
+   email address** you used for this SLAC Guest Gateway registration. See
+   :doc:`atlassian_account`.
 
 
 Handling the SLAC Invitation Email: Step by Step
@@ -144,7 +152,7 @@ What you do next depends on whether you have already registered a federated acco
 
 * `Option 1 <option1_>`_: You are a **new** DESC member or you have **never** registered credentials with SLAC to access the DESC space on Confluence 
 * **Option 2**: You have already registered your federated account for SLAC access. Log in with the **same** federated credentials you registered previously.  This is important to make sure you are linked to your existing Confluence account. If using a SLAC AD account, please follow the `directions here to log in <http://lsstdesc.org/slac-auth/getting_started/slac_account.html>`__. If unsure about what type of credentials you used, please check this `spreadsheet <https://docs.google.com/spreadsheets/d/1ZWFefZjDcDNCez63lhpNaquLmJ9pYb71LW-Q6Jr_jgI/edit?usp=sharing>`__.
-* **Option 3**: You have a SLAC Guest account `Log in using your SLAC Guest account credentials <https://github.com/LSSTDESC/slac-auth/blob/main/docs/source/getting_started/slac_guest.rst#id2>`_
+* **Option 3**: You have a SLAC Guest account. On the page the link opens, search for **SLAC Guest** and log in with your SLAC Guest account credentials (see steps 3–6 of :ref:`Logging into SLAC Confluence with a SLAC Guest Account <slac-guest-login>`). You do not need to log in to Atlassian for this step.
 
 When you successfully complete this final step, you should see a "Thank you for registering your federated identity with the SLAC Guest Gateway!" message
 
@@ -194,3 +202,20 @@ Once you have registered your federated credentials, your registration data will
 After you have completed this process, if you are a new DESC member, it will take SLAC up to 2 business days to add your registered credentials to the DESC group on SLAC Confluence. 
 
 You will be notified when your Confluence access is ready.
+
+Logging into SLAC Confluence
+----------------------------
+
+SLAC Confluence is now hosted on Atlassian Cloud. The DESC space is at
+`https://slac.atlassian.net/wiki/spaces/LSSTDESC <https://slac.atlassian.net/wiki/spaces/LSSTDESC>`__.
+
+Logging in takes two steps: first an Atlassian account, then your SLAC
+credentials.
+
+1. Create and verify your Atlassian account, using the **same email address**
+   you used for this SLAC Guest Gateway registration: :doc:`atlassian_account`.
+2. Then follow the instructions for the credentials you registered:
+
+   * Federated (institutional) identity: :doc:`slac_fed_login`
+   * SLAC Guest account: :ref:`slac-guest-login`
+   * SLAC Computing (AD/Windows) account: :doc:`slac_account`
