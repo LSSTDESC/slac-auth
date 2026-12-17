@@ -78,13 +78,13 @@ the password you just set.
    :width: 50%
    :alt: SLAC Guest account login screen
 
- A verification code will be sent to your email address.
+A verification code will be sent to your email address.
 
 .. image:: https://github.com/user-attachments/assets/1b16dbfe-b362-4505-ab58-5b0f46fa7d1f
    :width: 50%
    :alt: SLAC Guest account login screen
 
- Enter the code into the prompt and click "Confirm" to finish logging in.
+Enter the code into the prompt and click "Confirm" to finish logging in.
 
 .. image:: https://github.com/user-attachments/assets/c5c36778-077e-4415-b571-1cf620d9ff26
    :width: 50%
@@ -101,48 +101,55 @@ Once logged in your should see this confirmation:
 Logging into SLAC Confluence with a SLAC Guest Account
 --------------------------------------------------------
 
-.. image:: https://github.com/user-attachments/assets/d46358f5-16e5-461c-ae98-50e1d9d64475
-   :width: 50%
-   :alt: SLAC Confluence login page
+SLAC Confluence is now hosted on Atlassian Cloud, so logging in takes two
+steps: first your Atlassian account, then your SLAC Guest account. SLAC IT's
+documentation for this change is available in
+`KB0015519 <https://slacprod.servicenowservices.com/kb_view.do?sysparm_article=KB0015519>`__.
 
-1. Use the text box at the bottom where it says **Enter Identity Provider Name**
-   to search for **SLAC Guest**.
-2. Click **SLAC Guest**. This will bring up a login page:
+1. Visit an LSST DESC Confluence URL, such as the
+   `DESC space in SLAC Confluence <https://slac.atlassian.net/wiki/spaces/LSSTDESC>`__.
+2. Log in with your **Atlassian account**. If you don't have one yet, or it
+   hasn't been verified, see :doc:`atlassian_account`.
+3. You will be redirected to the SLAC single sign-on page. Use the text box
+   where it says **Enter Identity Provider Name** to search for
+   **SLAC Guest**.
+4. Click **SLAC Guest**. This will bring up a login page:
 
    .. image:: https://github.com/user-attachments/assets/1d924b8a-44b4-4e69-bda3-6ec27abb068a
       :width: 50%
       :alt: SLAC Guest login screen
 
-3. Provide your SLAC Guest username and password and click **Login**.
+5. Provide your SLAC Guest username and password and click **Login**.
 
-4. A two-factor authentication code will be sent to the email associated with your account.
+6. A two-factor authentication code will be sent to the email associated with
+   your account. Enter the code to finish logging in.
+
+.. tip::
+
+   If you are logged into the wrong Atlassian account, or the login keeps
+   looping, try again from a private/incognito browser window.
 
 
 Forgotten Password for SLAC Guest Accounts
 --------------------------------------------
 
-Point your web browser to:
-https://confluence.slac.stanford.edu/display/LSSTDESC/Home
-
-.. image:: https://github.com/user-attachments/assets/d46358f5-16e5-461c-ae98-50e1d9d64475
-   :width: 50%
-   :alt: SLAC Confluence login page
-
-1. Use the text box at the bottom where it says **Enter Identity Provider Name**
-   to search for **SLAC Guest**.
-2. Click **SLAC Guest**. This will bring up a login page:
+1. Visit an LSST DESC web page, such as the `DESC Member Database <https://srs.slac.stanford.edu/GroupManager/exp/LSST-DESC/protected/users.jsp>`__.
+2. You will be redirected to the SLAC single sign-on page. Use the text box
+   where it says **Enter Identity Provider Name** to search for
+   **SLAC Guest**.
+3. Click **SLAC Guest**. This will bring up a login page:
 
    .. image:: https://github.com/user-attachments/assets/1d924b8a-44b4-4e69-bda3-6ec27abb068a
       :width: 50%
       :alt: SLAC Guest login screen
 
-3. Click **Forgot Password?**
+4. Click **Forgot Password?**
 
    .. image:: https://github.com/user-attachments/assets/2f08a89a-d60f-4921-bc14-e0477b664a62
       :width: 50%
       :alt: Forgot Password form
 
-4. Enter your SLAC Guest account username (the email you used when creating the
+5. Enter your SLAC Guest account username (the email you used when creating the
    account) and click **Send Email**.
 
 

@@ -1,20 +1,33 @@
-How to log into SLAC web applications using your SLAC Federated Identity
-========================================================================
+How to log into SLAC Confluence using your SLAC Computing (AD) account
+======================================================================
 
-When you visit a SLAC web application such as the
-`DESC space in SLAC Confluence <https://confluence.slac.stanford.edu/display/LSSTDESC/Home>`__
-and click "Log in", you will see a login screen:
+SLAC Confluence is now hosted on Atlassian Cloud, so logging in takes two
+steps: first your Atlassian account, then your SLAC credentials.
 
-.. image:: https://github.com/user-attachments/assets/552b59eb-07fb-4527-906b-b694aa98ed9f
-   :alt: SLAC Confluence login screen
-   :width: 40%
+.. note::
 
-Click on "SLAC Login" and log in using your SLAC AD/Windows SSO credentials.
+   SLAC IT's documentation for this change is available in
+   `KB0015519 <https://slacprod.servicenowservices.com/kb_view.do?sysparm_article=KB0015519>`__.
 
-If this is the first time you have logged in using your SLAC Windows
-credentials, you may be prompted to set up DUO for two-factor authentication.
-Details about Duo and two-factor authentication at SLAC are available
-`on this web page <https://it.slac.stanford.edu/support/KB0010216#mcetoc_1frvrbjf173>`__.
+1. Visit an LSST DESC Confluence URL, such as the
+   `DESC space in SLAC Confluence <https://slac.atlassian.net/wiki/spaces/LSSTDESC>`__.
+2. Log in with your **Atlassian account**. If you don't have one yet, or it
+   hasn't been verified, see :doc:`atlassian_account`.
+3. You will be redirected to the SLAC single sign-on page. Click
+   **SLAC Login** and log in using your SLAC AD/Windows SSO credentials.
+
+   If this is the first time you have logged in using your SLAC Windows
+   credentials, you may be prompted to set up Duo for two-factor
+   authentication. Details about Duo and two-factor authentication at SLAC are
+   available
+   `on this web page <https://it.slac.stanford.edu/support/KB0010216#mcetoc_1frvrbjf173>`__.
+
+If all is well, you should be logged into SLAC Confluence.
+
+.. tip::
+
+   If you are logged into the wrong Atlassian account, or the login keeps
+   looping, try again from a private/incognito browser window.
 
 How to complete the annual SLAC CyberSecurity Training
 ======================================================
