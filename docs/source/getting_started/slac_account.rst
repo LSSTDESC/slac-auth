@@ -11,6 +11,12 @@ steps: first your Atlassian account, then your SLAC credentials.
 
 1. Visit an LSST DESC Confluence URL, such as the
    `DESC space in SLAC Confluence <https://slac.atlassian.net/wiki/spaces/LSSTDESC>`__.
+
+   If you see this icon, please click it to log in:
+
+   .. image:: https://github.com/user-attachments/assets/219aceb9-ca32-488f-9f11-7c1747f3a419
+      :alt: Atlassian login icon
+
 2. Log in with your **Atlassian account**. If you don't have one yet, or it
    hasn't been verified, see :doc:`atlassian_account`.
 3. You will be redirected to the SLAC single sign-on page. Click
