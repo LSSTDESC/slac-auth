@@ -24,7 +24,7 @@ identity.
 1. Visit an LSST DESC Confluence URL, such as the
    `DESC space in SLAC Confluence <https://slac.atlassian.net/wiki/spaces/LSSTDESC>`__.
 
-   If you see this icon, please click it to log in:
+   If you see this icon in the top right cordner of the page, please click it to log in:
 
    .. image:: https://github.com/user-attachments/assets/219aceb9-ca32-488f-9f11-7c1747f3a419
       :alt: Atlassian login icon
