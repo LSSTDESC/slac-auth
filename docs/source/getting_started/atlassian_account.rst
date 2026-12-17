@@ -52,7 +52,7 @@ columns:
    logging in to SLAC. For privacy, the username part is hidden and only the
    domain after the ``@`` is shown, for example::
 
-      Abramo, Luis (@usp.br)
+      LastName, FirstName (@usp.br)
 
    The domain tells you which credentials to use at the SLAC single sign-on
    step:
