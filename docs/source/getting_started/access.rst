@@ -85,12 +85,9 @@ email lsst-desc-help@slac.stanford.edu.
 LSST DESC Publication Database (PubDB)
 --------------------------------------
 
-Visit the `PubDB website <https://lsstdesc.slac.stanford.edu/DESCPub/app>`__ and you will be redirected to the SLAC single sign-on (SSO) page, where you log
-   in with your federated (institutional) identity, your SLAC Guest account, or your SLAC Computing (AD/Windows) account.
+Visit the `PubDB website <https://lsstdesc.slac.stanford.edu/DESCPub/app>`__ and you will be redirected to the SLAC single sign-on (SSO) page, where you log in with your `federated (institutional) identity <https://lsstdesc.org/slac-auth/getting_started/slac_fed_login.html>`__, your `SLAC Guest account <https://lsstdesc.org/slac-auth/getting_started/slac_guest.html#logging-into-slac-confluence-with-a-slac-guest-account>`__, or your `SLAC Computing (AD/Windows) account <https://lsstdesc.org/slac-auth/getting_started/slac_account.html#how-to-log-into-slac-confluence-using-your-slac-computing-ad-account>`__.  If unsure about which type of account you have, please see section above :ref:`lookup-spreadsheet`..
 
 LSST DESC Member Database
 -------------------------
 
-Visit the `DESC Member Database <https://srs.slac.stanford.edu/GroupManager/exp/LSST-DESC/protected/users.jsp>`__ website and you will be redirected to the SLAC single sign-on (SSO) page, where you log
-   in with your federated (institutional) identity, your SLAC Guest account, or your SLAC Computing (AD/Windows) account.
-
+Visit the `DESC Member Database <https://srs.slac.stanford.edu/GroupManager/exp/LSST-DESC/protected/users.jsp>`__ website and you will be redirected to the SLAC single sign-on (SSO) page, where you log in with your `federated (institutional) identity <https://lsstdesc.org/slac-auth/getting_started/slac_fed_login.html>`__, your `SLAC Guest account <https://lsstdesc.org/slac-auth/getting_started/slac_guest.html#logging-into-slac-confluence-with-a-slac-guest-account>`__, or your `SLAC Computing (AD/Windows) account <https://lsstdesc.org/slac-auth/getting_started/slac_account.html#how-to-log-into-slac-confluence-using-your-slac-computing-ad-account>`__.  If unsure about which type of account you have, please see section above :ref:`lookup-spreadsheet`..
