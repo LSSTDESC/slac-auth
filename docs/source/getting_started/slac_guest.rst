@@ -133,27 +133,23 @@ documentation for this change is available in
 Forgotten Password for SLAC Guest Accounts
 --------------------------------------------
 
-1. Visit an LSST DESC Confluence URL, such as the
-   `DESC space in SLAC Confluence <https://slac.atlassian.net/wiki/spaces/LSSTDESC>`__.
-2. Log in with your **Atlassian account** (see :doc:`atlassian_account`).
-   Note that this step uses your Atlassian password, not your SLAC Guest
-   password.
-3. You will be redirected to the SLAC single sign-on page. Use the text box
+1. Visit an LSST DESC web page, such as the `DESC Member Database <https://srs.slac.stanford.edu/GroupManager/exp/LSST-DESC/protected/users.jsp>`__.
+2. You will be redirected to the SLAC single sign-on page. Use the text box
    where it says **Enter Identity Provider Name** to search for
    **SLAC Guest**.
-4. Click **SLAC Guest**. This will bring up a login page:
+3. Click **SLAC Guest**. This will bring up a login page:
 
    .. image:: https://github.com/user-attachments/assets/1d924b8a-44b4-4e69-bda3-6ec27abb068a
       :width: 50%
       :alt: SLAC Guest login screen
 
-5. Click **Forgot Password?**
+4. Click **Forgot Password?**
 
    .. image:: https://github.com/user-attachments/assets/2f08a89a-d60f-4921-bc14-e0477b664a62
       :width: 50%
       :alt: Forgot Password form
 
-6. Enter your SLAC Guest account username (the email you used when creating the
+5. Enter your SLAC Guest account username (the email you used when creating the
    account) and click **Send Email**.
 
 
