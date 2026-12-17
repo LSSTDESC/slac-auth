@@ -12,10 +12,10 @@ on Atlassian Cloud. Logging in is a two-step process:
 2. You are then redirected to the SLAC single sign-on (SSO) page, where you log
    in with your `federated (institutional) identity <https://lsstdesc.org/slac-auth/getting_started/slac_fed_login.html>`__, your `SLAC Guest account <https://lsstdesc.org/slac-auth/getting_started/slac_guest.html#logging-into-slac-confluence-with-a-slac-guest-account>`__,
    or your `SLAC Computing (AD/Windows) account <https://lsstdesc.org/slac-auth/getting_started/slac_account.html#how-to-log-into-slac-confluence-using-your-slac-computing-ad-account>`__.  If unsure about which type of account you have, 
-   please see section below "Looking Up Your Details in the Spreadsheet".
+   please see section below :ref:`lookup-spreadsheet`..
 
 
-You must have a verified Atlassian account before you can get to the SLAC SSO step. `This page <https://lsstdesc.org/slac-auth/getting_started/atlassian_account.html>` explains how to create and verify one.
+You must have a verified Atlassian account before you can get to the SLAC SSO step. `This page <https://lsstdesc.org/slac-auth/getting_started/atlassian_account.html>`__ explains how to create and verify one.
 
 .. important::
 
@@ -45,9 +45,13 @@ DESC maintains a
 so you can check what SLAC has on record for you. Use your browser's search to find your name. The spreadsheet has two
 columns:
 
+**Atlassian username**
+   The email address your Atlassian account must use. When you log in to
+   Atlassian, or create a new Atlassian account, enter this email address.
+
 **Name and credentials for SLAC login**
    Your name, followed in parentheses by the credentials you registered for
-   logging in to SLAC. For privacy, the username part is hidden and only the
+   logging in to SLAC SSO. For privacy, the username part is hidden and only the
    domain after the ``@`` is shown, for example::
 
       LastName, FirstName (@usp.br)
@@ -65,10 +69,6 @@ columns:
      **federated identity** from that institution. Search for your
      institution and log in with your institutional credentials. See
      :doc:`slac_fed_login`.
-
-**Atlassian username**
-   The email address your Atlassian account must use. When you log in to
-   Atlassian, or create a new Atlassian account, enter this email address.
 
 If you do not appear in the spreadsheet, reach out on Slack ``#desc-help`` or
 email lsst-desc-help@slac.stanford.edu.
