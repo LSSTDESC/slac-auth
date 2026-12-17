@@ -5,9 +5,9 @@ Getting Started with SLAC Authentication
    :maxdepth: 1
    :caption: Contents:
 
-   slac_account
-   slac_invite
+   access
    slac_invite_sgg
+   slac_account
    atlassian_account
    slac_fed_login
    slac_guest
