@@ -15,7 +15,7 @@ on Atlassian Cloud. Logging in is a two-step process:
    please see section below "Looking Up Your Details in the Spreadsheet".
 
 
-You must have a verified Atlassian account before you can get to the SLAC SSO step. `This page <https://lsstdesc.org/slac-auth/getting_started/atlassian_account.html>` explains how to create and verify one.
+You must have a verified Atlassian account before you can get to the SLAC SSO step. `This page <https://lsstdesc.org/slac-auth/getting_started/atlassian_account.html>`__ explains how to create and verify one.
 
 .. important::
 
