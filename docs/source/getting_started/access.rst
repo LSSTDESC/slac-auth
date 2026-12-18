@@ -76,8 +76,8 @@ columns:
      institution and log in with your institutional credentials. See
      :doc:`slac_fed_login`.
 
-If you do not appear in the spreadsheet, reach out on Slack ``#desc-help`` or
-email lsst-desc-help@slac.stanford.edu.
+If you do not appear in the spreadsheet, please search your email for a message with the subject line: Invitation to register with SLAC National Accelerator Laboratory.  If you find that email, please follow the instructions `here <https://lsstdesc.org/slac-auth/getting_started/slac_invite_sgg.html>`__.  
+Otherwise, reach out on Slack ``#desc-help`` or email lsst-desc-help@slac.stanford.edu.
 
 
 
